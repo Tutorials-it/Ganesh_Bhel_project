@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Ganesh Bhel</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="images/logo2.png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+</head>
+
+<body class="bg-slider">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <img src="images/logo2.png" alt="Ganesh Bhel Logo" />
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#contact">Contact</a></li> 
+    </ul>
+    <div class="hamburger">&#9776;</div>
+  </nav>
+
+
+  <section class="hero">
+  <div class="hero-overlay">
+    
+    <h2 class="falling-text"> Welcome&nbsp;to&nbsp;Ganesh&nbsp;Bhel</h2>
+
+<script>
+  // Split text into spans for letter animation
+  const text = document.querySelector('.falling-text');
+  const letters = text.textContent.split('');
+  text.textContent = '';
+  letters.forEach(letter => {
+    const span = document.createElement('span');
+    span.textContent = letter;
+    text.appendChild(span);
+  });
+</script>
+
+
+    <p class="caption" style="font-size: 40px;color: yellow;font-size: 24px;"><marquee>"Experience the true taste of freshness and flavor at Ganesh Bhel!"</marquee></p>
+  </div>
+</section>
+
+
+<!-- Food Showcase Section -->
+<section class="food-showcase">
+  <h2 class="showcase-title">Our Signature Specials 🍴</h2>
+  <div class="carousel">
+    <div class="slide-track">
+      <div class="slide"><img src="images/panipuri2.png" alt="Pani Puri"></div>
+      <div class="slide"><img src="images/shevpuri.png" alt="Shev Puri"></div>
+      <div class="slide"><img src="images/samosachat2.png" alt="Samosa Chaat"></div>
+      <div class="slide"><img src="images/dahipuri2.png" alt="Dahi Puri"></div>
+      <div class="slide"><img src="images/cheesdabeli2.png" alt="Cheese Dabeli"></div>
+      <div class="slide"><img src="images/samosachat2.png" alt="Bhel Puri"></div>
+
+      <!-- Repeat for smooth loop -->
+      <div class="slide"><img src="images/panipuri2.png" alt="Pani Puri"></div>
+      <div class="slide"><img src="images/shevpuri.png" alt="Shev Puri"></div>
+      <div class="slide"><img src="images/samosachat2.png" alt="Samosa Chaat"></div>
+      <div class="slide"><img src="images/dahipuri2.png" alt="Dahi Puri"></div>
+      <div class="slide"><img src="images/cheesdabeli2.png" alt="Cheese Dabeli"></div>
+      <div class="slide"><img src="images/bhelpuri.png" alt="Bhel Puri"></div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- About Section -->
+<section class="about-container" id="about">
+  <div class="bg-animation">
+    <img src="images/panipuri2.png" alt="background food" class="floating-img img1">
+    <img src="images/shevpuri.png" alt="background food" class="floating-img img2">
+    <img src="images/samosachat2.png" alt="background food" class="floating-img img3">
+    <img src="images/shevpuri.png" alt="background food" class="floating-img img4">
+  </div>
+
+  <h1 class="about-heading">About Us</h1>
+  <div class="about-content">
+    <div class="about-text">
+      <p>
+        Welcome to <strong>Ganesh Bhel</strong>, where tradition meets taste!  
+        For years, we have been serving mouthwatering chaat and snacks that bring people together.  
+        Our mission is to serve delicious, hygienic, and authentic Indian street food – with a smile!  
+        <br><br>
+        Founded with love for authentic flavors, Ganesh Bhel has become a go-to destination for food lovers
+        who cherish the vibrant spirit of Indian street cuisine.
+      </p>
+    </div>
+
+    <div class="about-image">
+      <img src="Images/shop2.png" alt="Ganesh Bhel Shop">
+    </div>
+  </div>
+
+  <div class="cards">
+    <div class="card" style="background-color: rgb(234, 202, 156);"><i class="fa-solid fa-utensils"></i><h3>Master Chef</h3><p style="color: rgb(79, 21, 4);">Our experienced chefs craft each dish with love and precision.</p></div>
+    <div class="card" style="background-color: rgb(234, 202, 156);"><i class="fas fa-leaf"></i><h3>Quality Food</h3><p  style="color: rgb(79, 21, 4);">We use the freshest ingredients and maintain the highest hygiene standards.</p></div>
+    <div class="card" style="background-color: rgb(234, 202, 156);"><i class="fas fa-shopping-cart"></i><h3>Online Order</h3><p  style="color: rgb(79, 21, 4);">Order your favorite snacks online — quick & fresh!</p></div>
+    <div class="card" style="background-color: rgb(234, 202, 156);"><i class="fas fa-clock"></i><h3>24/7 Service</h3><p  style="color: rgb(79, 21, 4);">We’re here to serve you round the clock.</p></div>
+  </div>
+</section>
+ 
+
+  <!-- Feature Cards -->
+  <div class="cards">
+    <div class="card">
+      <i class="fa-solid fa-utensils"></i>
+      <h3>Master Chef</h3>
+      <p>Our experienced chefs craft each dish with love and precision, ensuring unforgettable taste in every bite.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-leaf"></i>
+      <h3>Quality Food</h3>
+      <p>We use the freshest ingredients and maintain the highest hygiene standards to deliver the best quality food.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-shopping-cart"></i>
+      <h3>Online Order</h3>
+      <p>Order your favorite snacks online with ease. Quick delivery, safe packaging, and fresh flavors guaranteed.</p>
+    </div>
+
+    <div class="card">
+      <i class="fas fa-clock"></i>
+      <h3>24/7 Service</h3>
+      <p>We’re here to serve you round the clock. Enjoy our offerings any time, day or night, without compromise.</p>
+    </div>
+  </div>
+
+  <!-- Mission, Vision, Values -->
+<section class="mvv-section" id="mission-vision">
+  <div class="mvv-card">
+    <h3>Our Mission</h3>
+    <p>To bring authentic, hygienic, and flavorful street food experiences to every food lover across India.</p>
+  </div>
+  <div class="mvv-card">
+    <h3>Our Vision</h3>
+    <p>To be the most loved and trusted name in Indian snacks by blending tradition with innovation.</p>
+  </div>
+  <div class="mvv-card">
+    <h3>Our Values</h3>
+    <p>Passion, quality, and integrity — we believe in serving happiness, one plate at a time.</p>
+  </div>
+</section>
+
+  <!-- Menu -->
+  <div class="menu-container" id="menu">
+    <h1 style="font-size: 50px;">Ganesh Bhel Menu</h1>
+    <div class="menu-grid">
+
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="images/samosachat.png" alt="Samosa Chaat" />
+            <h2>Samosa Chaat</h2>
+            <p>Golden samosas crushed and topped with chutneys, curd, onions, and sev.</p>
+            <p class="price">₹60</p>
+          </div>
+          <div class="flip-back">
+            <h2>Samosa Chaat</h2>
+            <p>Classic Indian chaat combining crisp samosas, curd, chutneys, and spices. A spicy, tangy delight!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="images/shevpuri.png" alt="Mumbai Shevpuri" />
+            <h2>Mumbai Shevpuri</h2>
+            <p>Spicy, tangy, and crispy Shevpuri with Mumbai’s street-style flavor.</p>
+            <p class="price">₹50</p>
+          </div>
+          <div class="flip-back">
+            <h2>Mumbai Shevpuri</h2>
+            <p>Loaded with chutneys, veggies, and sev – the authentic Mumbai snack that never disappoints!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="images/dahipuri.png" alt="Dahi Puri" />
+            <h2>Dahi Puri</h2>
+            <p>Stuffed puris filled with potatoes, curd, chutneys, and sev – a creamy delight!</p>
+            <p class="price">₹55</p>
+          </div>
+          <div class="flip-back">
+            <h2>Dahi Puri</h2>
+            <p>Soft puris, cool curd, and tangy chutneys – the perfect mix of textures and flavors!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="images/cheesdabeli.png" alt="Cheese Dabeli" />
+            <h2>Cheese Dabeli</h2>
+            <p>Soft pav stuffed with spicy potato filling and loaded with melted cheese.</p>
+            <p class="price">₹45</p>
+          </div>
+          <div class="flip-back">
+            <h2>Cheese Dabeli</h2>
+            <p>Kutch’s famous Dabeli gets a cheesy twist — perfectly toasted, spicy, and irresistible!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="images/olibhel.png" alt="Cheese Dabeli" />
+            <h2>Cheese Dabeli</h2>
+            <p>Soft pav stuffed with spicy potato filling and loaded with melted cheese.</p>
+            <p class="price">₹45</p>
+          </div>
+          <div class="flip-back">
+            <h2>Cheese Dabeli</h2>
+            <p>Kutch’s famous Dabeli gets a cheesy twist — perfectly toasted, spicy, and irresistible!</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="flip-card">
+        <div class="flip-inner">
+          <div class="flip-front">
+            <img src="images/panipuri.png" alt="Cheese Dabeli" />
+            <h2>Cheese Dabeli</h2>
+            <p>Soft pav stuffed with spicy potato filling and loaded with melted cheese.</p>
+            <p class="price">₹45</p>
+          </div>
+          <div class="flip-back">
+            <h2>Cheese Dabeli</h2>
+            <p>Kutch’s famous Dabeli gets a cheesy twist — perfectly toasted, spicy, and irresistible!</p>
+          </div>
+        </div>
+      </div>
+
+
+
+    </div>
+  </div>
+
+  <section class="party-note">
+  <strong style="color: black;">Party orders are also accepted.</strong>
+  <p class="big-text">Contact us now to customize your party menu!</p>
+</section>
+
+  <!-- Contact -->
+  <div class="contact-container" id="contact">
+    <h1>Contact Us</h1>
+    <p class="subheading">We deliver delicious food</p>
+    <form class="contact-form">
+      <div class="form-group">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your full name" required>
+      </div>
+      <div class="form-group">
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" placeholder="Your delivery address" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="mobile">Mobile No:</label>
+        <input type="tel" id="mobile" name="mobile" placeholder="Your mobile number" required>
+      </div>
+      <div class="form-group">
+        <label for="note">Note:</label>
+        <textarea id="note" name="note" placeholder="Any special instructions or notes"></textarea>
+      </div>
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-about">
+        <img src="images/logo2.png" alt="Ganesh Bhel Logo" />
+        <p>Serving authentic flavors and freshness since day one. Visit us for a taste you'll never forget.</p>
+      </div>
+      <div class="footer-links">
+        <h3>Quick Links :</h3>
+        <ul>
+          <a href="index.html">Home</a><br>
+          <a href="#about">About</a><br>
+          <a href="#menu">Menu</a><br>
+          <a href="#contact">Contact</a>
+        </ul>
+      </div>
+      <div class="footer-contact">
+        <h3>Contact Us :</h3>
+        <p>Email: info@ganeshbhel.com</p>
+        <p>Phone: +91 8459824974</p>
+        <p>Address: Shop No 3, Garli Heritage, Masulkar Colony, Ajmera, Pimpri, Pune-18</p>
+      </div>
+      <div class="footer-social">
+        <h3>Follow Us :</h3>
+        <a href="https://wa.me/918459824974" target="_blank"><i class="fab fa-whatsapp fa-2x"></i></a>
+        <a href="https://www.instagram.com/ganeshbhel" target="_blank"><i class="fab fa-instagram fa-2x"></i></a>
+        <a href="https://www.facebook.com/ganeshbhel" target="_blank"><i class="fab fa-facebook fa-2x"></i></a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Ganesh Bhel. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Navbar Toggle -->
+  <script>
+    document.querySelector(".hamburger").onclick = () => {
+      document.querySelector(".nav-links").classList.toggle("active");
+    };
+  </script>
+
+</body>
+</html>
